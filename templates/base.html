@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru" id="htmlRoot">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}FinSmart Cafe - Умный учёт финансов{% endblock %}</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    {% block extra_css %}{% endblock %}
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body {% block body_attrs %}{% endblock %}>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="{{ url_for('index') }}" class="nav-brand">
+                <img src="{{ url_for('static', filename='img/logo.svg') }}" alt="FinSmart Logo" class="nav-logo">
+                FinSmart Cafe
+            </a>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="{{ url_for('index') }}" class="{% if request.endpoint == 'index' %}active{% endif %}" data-i18n="nav.home">Главная</a>
+                <a href="{{ url_for('about') }}" class="{% if request.endpoint == 'about' %}active{% endif %}" data-i18n="nav.about">О системе</a>
+                <a href="{{ url_for('features') }}" class="{% if request.endpoint == 'features' %}active{% endif %}" data-i18n="nav.features">Возможности</a>
+                <a href="{{ url_for('pricing') }}" class="{% if request.endpoint == 'pricing' %}active{% endif %}" data-i18n="nav.pricing">Тарифы</a>
+            </div>
+            
+            <div class="nav-actions">
+                <div class="lang-switch" id="langSwitch" role="group" aria-label="Language">
+                    <button type="button" class="lang-btn active" data-lang="ru" data-i18n="lang.ru">RU</button>
+                    <span class="lang-sep">|</span>
+                    <button type="button" class="lang-btn" data-lang="en" data-i18n="lang.en">EN</button>
+                    <span class="lang-sep">|</span>
+                    <button type="button" class="lang-btn" data-lang="uz" data-i18n="lang.uz">UZ</button>
+                </div>
+                <a href="{{ url_for('application') }}" class="btn btn-primary" data-i18n="nav.open_app">🚀 Открыть систему</a>
+            </div>
+            
+            <button class="nav-toggle" id="navToggle">☰</button>
+        </div>
+    </nav>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <div class="footer-brand">
+                    <img src="{{ url_for('static', filename='img/logo.svg') }}" alt="FinSmart Logo" class="footer-logo">
+                    FinSmart Cafe
+                </div>
+                <p data-i18n="footer.tagline">Система учёта для предприятий общественного питания Узбекистана</p>
+            </div>
+            <div class="footer-col">
+                <h3 data-i18n="footer.links">Ссылки</h3>
+                <a href="{{ url_for('index') }}" data-i18n="nav.home">Главная</a>
+                <a href="{{ url_for('about') }}" data-i18n="nav.about">О системе</a>
+                <a href="{{ url_for('features') }}" data-i18n="nav.features">Возможности</a>
+                <a href="{{ url_for('pricing') }}" data-i18n="nav.pricing">Тарифы</a>
+                <a href="{{ url_for('application') }}" data-i18n="nav.footer_app">Приложение</a>
+            </div>
+            <div class="footer-col">
+                <h3 data-i18n="footer.info">Информация</h3>
+                <p data-i18n="footer.diploma">Дипломный проект 2026</p>
+                <p data-i18n="footer.nsbu">НСБУ Узбекистан</p>
+                <p data-i18n="footer.mvp">MVP 1.0</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer.copyright">© 2026 FinSmart Cafe. Разработано для кафе и ресторанов малого бизнеса РУз</p>
+        </div>
+    </footer>
+
+    <script defer src="https://cdn.jsdelivr.net/npm/i18next@23.15.1/dist/umd/i18next.min.js"></script>
+    <script defer src="{{ url_for('static', filename='js/i18n.js') }}"></script>
+    <script defer src="{{ url_for('static', filename='js/main.js') }}"></script>
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

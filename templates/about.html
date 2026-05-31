@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+
+{% block body_attrs %}data-i18n-title="meta.title_about"{% endblock %}
+
+{% block title %}FinSmart Cafe - О системе{% endblock %}
+
+{% block extra_css %}
+<style>
+    .about-section { padding: 80px 5%; max-width: 1000px; margin: 0 auto; }
+    .about-header { text-align: center; margin-bottom: 50px; }
+    .goals-list { list-style: none; padding: 0; display: grid; gap: 15px; }
+    .goals-list li { background: var(--bg-card); padding: 15px 20px; border-radius: var(--radius); border: 1px solid var(--border); display: flex; align-items: center; gap: 15px; }
+    .goals-list li::before { content: "✓"; color: var(--blue-light); font-weight: bold; font-size: 1.2em; }
+    
+    .tech-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin: 40px 0; }
+    .tech-card { background: var(--bg-card); padding: 25px; border-radius: var(--radius); border: 1px solid var(--border); text-align: center; transition: var(--transition); }
+    .tech-card:hover { border-color: var(--blue-primary); transform: translateY(-5px); }
+    .tech-card h4 { color: var(--blue-light); margin-bottom: 10px; }
+    
+    .comparison-table { width: 100%; border-collapse: collapse; margin: 40px 0; background: var(--bg-card); border-radius: var(--radius); overflow: hidden; }
+    .comparison-table th, .comparison-table td { padding: 15px; text-align: left; border-bottom: 1px solid var(--border); }
+    .comparison-table th { background: rgba(255,255,255,0.05); font-weight: 600; color: var(--blue-light); }
+    .comparison-table tr:last-child td { border-bottom: none; }
+    
+    .project-info { background: linear-gradient(135deg, rgba(37,99,235,0.1), transparent); border: 1px solid var(--blue-glow); padding: 30px; border-radius: var(--radius-lg); margin-top: 40px; }
+</style>
+{% endblock %}
+
+{% block content %}
+<section class="about-section">
+    <div class="about-header">
+        <h1 data-i18n="about.title">О системе FinSmart Cafe</h1>
+        <p class="subtitle" data-i18n="about.subtitle">FinSmart Cafe — информационная система учёта и анализа финансовых показателей предприятия, разработанная в рамках дипломного проекта по теме «Информационные системы учёта в экономике».</p>
+    </div>
+
+    <h3 data-i18n="about.goals_title">Цели системы</h3>
+    <ul class="goals-list">
+        <li data-i18n="about.g1">Автоматизация финансового учёта</li>
+        <li data-i18n="about.g2">Визуализация ключевых показателей</li>
+        <li data-i18n="about.g3">Прогнозирование на основе исторических данных</li>
+        <li data-i18n="about.g4">Соответствие стандартам НСБУ Республики Узбекистан</li>
+    </ul>
+
+    <h3 style="margin-top: 50px;" data-i18n="about.tech_title">Технологии</h3>
+    <div class="tech-grid">
+        <div class="tech-card">
+            <h4 data-i18n="about.tech.flask_t">Python Flask</h4>
+            <p data-i18n="about.tech.flask_d">Веб-фреймворк</p>
+        </div>
+        <div class="tech-card">
+            <h4 data-i18n="about.tech.chart_t">Chart.js</h4>
+            <p data-i18n="about.tech.chart_d">Визуализация данных</p>
+        </div>
+        <div class="tech-card">
+            <h4 data-i18n="about.tech.ls_t">localStorage</h4>
+            <p data-i18n="about.tech.ls_d">Хранение данных</p>
+        </div>
+        <div class="tech-card">
+            <h4 data-i18n="about.tech.lr_t">Линейная регрессия</h4>
+            <p data-i18n="about.tech.lr_d">Прогнозирование (ML)</p>
+        </div>
+    </div>
+
+    <h3 style="margin-top: 50px;" data-i18n="about.cmp.title">Сравнение с аналогами</h3>
+    <div style="overflow-x: auto;">
+        <table class="comparison-table">
+            <thead>
+                <tr>
+                    <th data-i18n="about.cmp.criterion">Критерий</th>
+                    <th>1С:ERP</th>
+                    <th>QuickBooks</th>
+                    <th>SAP</th>
+                    <th style="color: var(--blue-primary);">FinSmart Cafe</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td data-i18n="about.cmp.cost">Стоимость</td>
+                    <td>$500+/год</td>
+                    <td>$300/год</td>
+                    <td>$10000+</td>
+                    <td style="color: var(--green);" data-i18n="about.cmp.free">Бесплатно</td>
+                </tr>
+                <tr>
+                    <td data-i18n="about.cmp.nsbu">НСБУ Узбекистан</td>
+                    <td data-i18n="about.cmp.partial">Частично</td>
+                    <td>❌</td>
+                    <td>❌</td>
+                    <td>✅</td>
+                </tr>
+                <tr>
+                    <td data-i18n="about.cmp.ml">ML прогноз</td>
+                    <td>❌</td>
+                    <td>❌</td>
+                    <td data-i18n="about.cmp.partial">Частично</td>
+                    <td>✅</td>
+                </tr>
+                <tr>
+                    <td data-i18n="about.cmp.simplicity">Простота</td>
+                    <td data-i18n="about.cmp.hard">Сложно</td>
+                    <td data-i18n="about.cmp.medium">Средне</td>
+                    <td data-i18n="about.cmp.very_hard">Очень сложно</td>
+                    <td data-i18n="about.cmp.simple">Просто</td>
+                </tr>
+                <tr>
+                    <td data-i18n="about.cmp.smb">Малый бизнес</td>
+                    <td>❌</td>
+                    <td>✅</td>
+                    <td>❌</td>
+                    <td>✅</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="project-info">
+        <h3 data-i18n="about.project.title">Информация о проекте</h3>
+        <p><strong data-i18n="about.project.year">Год:</strong> <span data-i18n="about.project.year_v">Дипломная работа, 2026</span></p>
+        <p><strong data-i18n="about.project.comp">Соответствие:</strong> <span data-i18n="about.project.comp_v">НСБУ №1, НСБУ №3</span></p>
+        <p><strong data-i18n="about.project.ver">Версия:</strong> <span data-i18n="about.project.ver_v">MVP 1.0</span></p>
+    </div>
+</section>
+{% endblock %}

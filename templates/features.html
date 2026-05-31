@@ -1,0 +1,173 @@
+{% extends "base.html" %}
+
+{% block body_attrs %}data-i18n-title="meta.title_features"{% endblock %}
+
+{% block title %}FinSmart Cafe - Возможности{% endblock %}
+
+{% block extra_css %}
+<style>
+    .features-page { padding: 80px 5%; max-width: 1200px; margin: 0 auto; }
+    .page-header { text-align: center; margin-bottom: 60px; }
+    
+    .feature-row { display: flex; align-items: center; gap: 40px; margin-bottom: 80px; }
+    .feature-row:nth-child(even) { flex-direction: row-reverse; }
+    
+    .feature-text { flex: 1; }
+    .feature-text h2 { color: var(--blue-light); margin-bottom: 20px; font-size: 2em; }
+    .feature-text ul { list-style: none; padding: 0; margin-top: 20px; }
+    .feature-text li { margin-bottom: 10px; padding-left: 25px; position: relative; }
+    .feature-text li::before { content: "•"; color: var(--blue-primary); position: absolute; left: 0; font-size: 1.5em; line-height: 1; }
+    
+    .feature-mockup { flex: 1; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 20px; box-shadow: var(--shadow); position: relative; overflow: hidden; min-height: 300px; }
+    
+    /* Стилизация макетов для наглядности */
+    .mock-header { height: 30px; border-bottom: 1px solid var(--border); margin-bottom: 20px; display: flex; gap: 8px; align-items: center; }
+    .mock-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--text-muted); }
+    .mock-box { background: rgba(255,255,255,0.03); border-radius: 8px; margin-bottom: 10px; }
+    
+    @media (max-width: 768px) {
+        .feature-row, .feature-row:nth-child(even) { flex-direction: column; }
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<section class="features-page">
+    <div class="page-header">
+        <h1 class="display-title" data-i18n="features.page_title">Возможности платформы</h1>
+        <p class="subtitle" data-i18n="features.page_sub">Детальный обзор всех модулей системы FinSmart Cafe</p>
+    </div>
+
+    <!-- 1. Дашборд -->
+    <div class="feature-row">
+        <div class="feature-text">
+            <h2 data-i18n="features.f1.t">1. Дашборд</h2>
+            <p data-i18n="features.f1.p">Мгновенный снимок финансового здоровья вашего предприятия в реальном времени.</p>
+            <ul>
+                <li data-i18n="features.f1.l1">KPI карточки (Выручка, Расходы, Прибыль, Рентабельность)</li>
+                <li data-i18n="features.f1.l2">Динамика прибыли по месяцам (Chart.js)</li>
+                <li data-i18n="features.f1.l3">Структура расходов</li>
+                <li data-i18n="features.f1.l4">Сравнение кварталов</li>
+            </ul>
+        </div>
+        <div class="feature-mockup">
+            <div class="mock-header">
+                <div class="mock-dot" style="background:#ef4444"></div>
+                <div class="mock-dot" style="background:#f59e0b"></div>
+                <div class="mock-dot" style="background:#10b981"></div>
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 20px;">
+                <div class="mock-box" style="height: 60px; border-left: 3px solid var(--blue-primary);"></div>
+                <div class="mock-box" style="height: 60px; border-left: 3px solid var(--green);"></div>
+            </div>
+            <div class="mock-box" style="height: 120px;"></div>
+        </div>
+    </div>
+
+    <!-- 2. Ввод данных -->
+    <div class="feature-row">
+        <div class="feature-text">
+            <h2 data-i18n="features.f2.t">2. Ввод данных</h2>
+            <p data-i18n="features.f2.p">Удобная форма для ввода показателей с учётом специфики малого бизнеса Узбекистана.</p>
+            <ul>
+                <li data-i18n="features.f2.l1">13 детальных полей</li>
+                <li data-i18n="features.f2.l2">Категоризация расходов</li>
+                <li data-i18n="features.f2.l3">Адаптация под НСБУ</li>
+                <li data-i18n="features.f2.l4">Автоматический пересчёт при сохранении</li>
+            </ul>
+        </div>
+        <div class="feature-mockup">
+            <div class="mock-header"></div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                <div class="mock-box" style="height: 40px;"></div>
+                <div class="mock-box" style="height: 40px;"></div>
+                <div class="mock-box" style="height: 40px;"></div>
+                <div class="mock-box" style="height: 40px;"></div>
+            </div>
+            <div class="mock-box" style="height: 40px; width: 50%; margin-top: 20px; background: var(--blue-primary);"></div>
+        </div>
+    </div>
+
+    <!-- 3. Прогноз прибыли -->
+    <div class="feature-row">
+        <div class="feature-text">
+            <h2 data-i18n="features.f3.t">3. Прогноз прибыли</h2>
+            <p data-i18n="features.f3.p">Использование алгоритмов машинного обучения (линейная регрессия) для предсказания будущих показателей.</p>
+            <ul>
+                <li data-i18n="features.f3.l1">Настройка периода прогнозирования</li>
+                <li data-i18n="features.f3.l2">Визуализация тренда</li>
+                <li data-i18n="features.f3.l3">Учёт коэффициента роста</li>
+            </ul>
+        </div>
+        <div class="feature-mockup">
+            <div class="mock-header"></div>
+            <div style="display: flex; gap: 10px; align-items: flex-end; height: 150px; padding: 20px;">
+                <div class="mock-box" style="width: 30px; height: 40%;"></div>
+                <div class="mock-box" style="width: 30px; height: 50%;"></div>
+                <div class="mock-box" style="width: 30px; height: 65%;"></div>
+                <div class="mock-box" style="width: 30px; height: 80%; background: rgba(37,99,235,0.5);"></div>
+                <div class="mock-box" style="width: 30px; height: 95%; background: rgba(37,99,235,0.5);"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. ИИ Советник -->
+    <div class="feature-row">
+        <div class="feature-text">
+            <h2 data-i18n="features.f4.t">4. ИИ Советник</h2>
+            <p data-i18n="features.f4.p">Умный помощник анализирует ваши данные и даёт персональные рекомендации.</p>
+            <ul>
+                <li data-i18n="features.f4.l1">Автоматические инсайты при открытии</li>
+                <li data-i18n="features.f4.l2">Анализ рентабельности</li>
+                <li data-i18n="features.f4.l3">Чат с ответами на ключевые вопросы</li>
+            </ul>
+        </div>
+        <div class="feature-mockup">
+            <div class="mock-header"></div>
+            <div class="mock-box" style="height: 60px; width: 80%; border-radius: 15px 15px 15px 0;"></div>
+            <div class="mock-box" style="height: 40px; width: 70%; border-radius: 15px 15px 0 15px; margin-left: auto; background: rgba(37,99,235,0.2);"></div>
+            <div class="mock-box" style="height: 80px; width: 85%; border-radius: 15px 15px 15px 0;"></div>
+        </div>
+    </div>
+
+    <!-- 5. Отчётность НСБУ -->
+    <div class="feature-row">
+        <div class="feature-text">
+            <h2 data-i18n="features.f5.t">5. Отчётность НСБУ</h2>
+            <p data-i18n="features.f5.p">Формирование структурированных таблиц согласно Национальным стандартам бухгалтерского учёта.</p>
+            <ul>
+                <li data-i18n="features.f5.l1">Таблицы финансовых результатов</li>
+                <li data-i18n="features.f5.l2">Процентная структура расходов</li>
+                <li data-i18n="features.f5.l3">Соответствие НСБУ №1, №3</li>
+            </ul>
+        </div>
+        <div class="feature-mockup">
+            <div class="mock-header"></div>
+            <div class="mock-box" style="height: 30px;"></div>
+            <div class="mock-box" style="height: 2px; background: var(--border);"></div>
+            <div class="mock-box" style="height: 25px;"></div>
+            <div class="mock-box" style="height: 25px;"></div>
+            <div class="mock-box" style="height: 25px;"></div>
+            <div class="mock-box" style="height: 25px;"></div>
+        </div>
+    </div>
+
+    <!-- 6. Экспорт -->
+    <div class="feature-row">
+        <div class="feature-text">
+            <h2 data-i18n="features.f6.t">6. Экспорт</h2>
+            <p data-i18n="features.f6.p">Сохранение результатов анализа для дальнейшего использования.</p>
+            <ul>
+                <li data-i18n="features.f6.l1">Печать отчётов (Print API)</li>
+                <li data-i18n="features.f6.l2">Скачивание базы данных (JSON)</li>
+                <li data-i18n="features.f6.l3">Управление хранилищем</li>
+            </ul>
+        </div>
+        <div class="feature-mockup" style="display: flex; align-items: center; justify-content: center; gap: 20px;">
+            <div class="mock-box" style="width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2em; background: rgba(37,99,235,0.1);">🖨️</div>
+            <div class="mock-box" style="width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2em; background: rgba(16,185,129,0.1);">💾</div>
+        </div>
+    </div>
+
+</section>
+{% endblock %}

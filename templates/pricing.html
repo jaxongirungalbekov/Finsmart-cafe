@@ -1,0 +1,301 @@
+{% extends "base.html" %}
+
+{% block body_attrs %}data-i18n-title="meta.title_pricing"{% endblock %}
+
+{% block title %}FinSmart Cafe - Тарифы{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+<style>
+/* Стили для страницы тарифов перенесены в app.css по ТЗ, но добавляем отступы здесь */
+.pricing-section {
+    padding: 80px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+.pricing-header {
+    margin-bottom: 50px;
+}
+.pricing-header h1 {
+    font-size: 2.5rem;
+    color: var(--text-primary);
+    margin-bottom: 15px;
+}
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+}
+.comparison-section {
+    margin-top: 80px;
+    background: var(--bg-card);
+    border-radius: var(--radius-lg);
+    padding: 40px;
+    border: 1px solid var(--border);
+}
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: center;
+}
+.comparison-table th, .comparison-table td {
+    padding: 15px;
+    border-bottom: 1px solid var(--border);
+}
+.comparison-table th {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+.comparison-table tr:nth-child(even) {
+    background: rgba(255,255,255,0.02);
+}
+.faq-section {
+    margin-top: 80px;
+    text-align: left;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.faq-item {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+.faq-item h4 {
+    margin: 0;
+    color: var(--text-primary);
+    display: flex;
+    justify-content: space-between;
+}
+.faq-item p {
+    margin: 15px 0 0 0;
+    color: var(--text-secondary);
+    display: none;
+}
+.faq-item.active p {
+    display: block;
+}
+.cta-block {
+    margin-top: 80px;
+    background: var(--blue-glow);
+    padding: 40px;
+    border-radius: var(--radius-lg);
+}
+</style>
+{% endblock %}
+
+{% block content %}
+<section class="pricing-section">
+    <div class="pricing-header">
+        <h1 data-i18n="pricing.title">Простые и прозрачные тарифы</h1>
+        <p class="subtitle" data-i18n="pricing.sub">Выберите план, который подходит вашему заведению</p>
+    </div>
+
+    <div class="billing-toggle">
+        <span data-i18n="pricing.monthly">Ежемесячно</span>
+        <div class="toggle-switch" id="billingToggle" onclick="toggleBilling()">
+            <div style="width: 20px; height: 20px; background: white; border-radius: 50%; position: absolute; top: 3px; left: 3px; transition: 0.3s;" id="toggleKnob"></div>
+        </div>
+        <span data-i18n="pricing.yearly">Ежегодно</span>
+        <span class="discount-badge" data-i18n="pricing.discount">-20%</span>
+    </div>
+
+    <div class="pricing-grid">
+        <!-- КАРТОЧКА 1 — Базовый -->
+        <div class="pricing-card">
+            <h3 data-i18n="pricing.basic">Базовый</h3>
+            <p class="subtitle" data-i18n="pricing.basic_sub">Для небольших кафе и точек питания</p>
+            <div class="pricing-price">
+                <div class="monthly-price">99 000<span data-i18n="pricing.per_mo">сум/мес</span></div>
+                <div class="yearly-price" style="display:none;">
+                    <s style="font-size: 16px; color: var(--text-muted);">99 000</s><br>
+                    79 200<span data-i18n="pricing.per_mo">сум/мес</span>
+                </div>
+            </div>
+            <a href="{{ url_for('application') }}" class="btn btn-outline" style="width:100%; margin: 20px 0;" data-i18n="pricing.start">Начать</a>
+            <ul class="pricing-feature-list">
+                <li>✅ <span data-i18n="pricing.f.basic_li1">Дашборд с KPI показателями</span></li>
+                <li>✅ <span data-i18n="pricing.f.basic_li2">Ввод финансовых данных</span></li>
+                <li>✅ <span data-i18n="pricing.f.basic_li3">Food Cost анализ</span></li>
+                <li>✅ <span data-i18n="pricing.f.basic_li4">Базовые отчёты (НСБУ)</span></li>
+                <li>✅ <span data-i18n="pricing.f.basic_li5">Прогноз прибыли (3 мес.)</span></li>
+                <li>✅ <span data-i18n="pricing.f.basic_li6">Сохранение данных</span></li>
+                <li style="opacity: 0.5;">❌ <span data-i18n="pricing.f.basic_no1">Аналитика меню</span></li>
+                <li style="opacity: 0.5;">❌ <span data-i18n="pricing.f.basic_no2">Управление складом</span></li>
+                <li style="opacity: 0.5;">❌ <span data-i18n="pricing.f.basic_no3">Управление сотрудниками</span></li>
+                <li style="opacity: 0.5;">❌ <span data-i18n="pricing.f.basic_no4">ИИ советник</span></li>
+                <li style="opacity: 0.5;">❌ <span data-i18n="pricing.f.basic_no5">Экспорт PDF</span></li>
+            </ul>
+        </div>
+
+        <!-- КАРТОЧКА 2 — Про -->
+        <div class="pricing-card featured">
+            <div class="pricing-badge">⭐ <span data-i18n="pricing.popular">Популярный</span></div>
+            <h3 data-i18n="pricing.pro">Про</h3>
+            <p class="subtitle" data-i18n="pricing.pro_sub">Для активно растущих кафе и ресторанов</p>
+            <div class="pricing-price">
+                <div class="monthly-price">229 000<span data-i18n="pricing.per_mo">сум/мес</span></div>
+                <div class="yearly-price" style="display:none;">
+                    <s style="font-size: 16px; color: var(--text-muted);">229 000</s><br>
+                    183 200<span data-i18n="pricing.per_mo">сум/мес</span>
+                </div>
+            </div>
+            <a href="{{ url_for('application') }}" class="btn btn-primary" style="width:100%; margin: 20px 0; background: linear-gradient(135deg, var(--blue-primary), var(--blue-light)); border: none;" data-i18n="pricing.choose_pro">Выбрать Про</a>
+            <ul class="pricing-feature-list">
+                <li>✅ <span data-i18n="pricing.f.pro_li1">Всё из Базового</span></li>
+                <li>✅ <span data-i18n="pricing.f.pro_li2">Аналитика меню (ТОП блюд)</span></li>
+                <li>✅ <span data-i18n="pricing.f.pro_li3">Управление складом</span></li>
+                <li>✅ <span data-i18n="pricing.f.pro_li4">Управление сотрудниками</span></li>
+                <li>✅ <span data-i18n="pricing.f.pro_li5">ИИ советник</span></li>
+                <li>✅ <span data-i18n="pricing.f.pro_li6">Прогноз прибыли (12 мес.)</span></li>
+                <li>✅ <span data-i18n="pricing.f.pro_li7">Экспорт PDF отчётов</span></li>
+                <li>✅ <span data-i18n="pricing.f.pro_li8">Скачать данные (JSON)</span></li>
+                <li style="opacity: 0.5;">❌ <span data-i18n="pricing.f.pro_no1">Многофилиальность</span></li>
+                <li style="opacity: 0.5;">❌ <span data-i18n="pricing.f.pro_no2">Приоритетная поддержка</span></li>
+            </ul>
+        </div>
+
+        <!-- КАРТОЧКА 3 — Бизнес -->
+        <div class="pricing-card business">
+            <div class="pricing-badge" style="background: #f59e0b;">🏢 <span data-i18n="pricing.for_chains">Для сетей</span></div>
+            <h3 data-i18n="pricing.business">Бизнес</h3>
+            <p class="subtitle" data-i18n="pricing.business_sub">Для сетей и крупных заведений</p>
+            <div class="pricing-price">
+                <div class="monthly-price">490 000<span data-i18n="pricing.per_mo">сум/мес</span></div>
+                <div class="yearly-price" style="display:none;">
+                    <s style="font-size: 16px; color: var(--text-muted);">490 000</s><br>
+                    392 000<span data-i18n="pricing.per_mo">сум/мес</span>
+                </div>
+            </div>
+            <a href="#" class="btn btn-outline" style="width:100%; margin: 20px 0; border-color: #f59e0b; color: #f59e0b;" data-i18n="pricing.contact">Связаться с нами</a>
+            <ul class="pricing-feature-list">
+                <li>✅ <span data-i18n="pricing.f.biz_li1">Всё из Про</span></li>
+                <li>✅ <span data-i18n="pricing.f.biz_li2">До 5 филиалов</span></li>
+                <li>✅ <span data-i18n="pricing.f.biz_li3">Сводный дашборд по всем точкам</span></li>
+                <li>✅ <span data-i18n="pricing.f.biz_li4">Управление несколькими меню</span></li>
+                <li>✅ <span data-i18n="pricing.f.biz_li5">Расширенная аналитика</span></li>
+                <li>✅ <span data-i18n="pricing.f.biz_li6">Приоритетная поддержка</span></li>
+                <li>✅ <span data-i18n="pricing.f.biz_li7">Персональный менеджер</span></li>
+                <li>✅ <span data-i18n="pricing.f.biz_li8">Индивидуальные отчёты</span></li>
+                <li>✅ <span data-i18n="pricing.f.biz_li9">API доступ</span></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ТАБЛИЦА СРАВНЕНИЯ -->
+    <div class="comparison-section">
+        <h2 data-i18n="pricing.compare_title">Сравнение тарифов</h2>
+        <table class="comparison-table">
+            <thead>
+                <tr>
+                    <th style="text-align: left;" data-i18n="pricing.feat_col">Функция</th>
+                    <th data-i18n="pricing.basic">Базовый</th>
+                    <th data-i18n="pricing.pro">Про</th>
+                    <th data-i18n="pricing.business">Бизнес</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="text-align: left;" data-i18n="pricing.feat.kpi">Дашборд KPI</td>
+                    <td>✅</td><td>✅</td><td>✅</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;" data-i18n="pricing.feat.food">Food Cost %</td>
+                    <td>✅</td><td>✅</td><td>✅</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;" data-i18n="pricing.feat.nsbu">Отчёты НСБУ</td>
+                    <td>✅</td><td>✅</td><td>✅</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;" data-i18n="pricing.feat.forecast">Прогноз прибыли</td>
+                    <td data-i18n="pricing.months_3">3 мес.</td><td data-i18n="pricing.months_12">12 мес.</td><td data-i18n="pricing.months_12">12 мес.</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;" data-i18n="pricing.feat.menu">Аналитика меню</td>
+                    <td style="color:var(--red);opacity:0.5;">❌</td><td>✅</td><td>✅</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;" data-i18n="pricing.feat.wh">Управление складом</td>
+                    <td style="color:var(--red);opacity:0.5;">❌</td><td>✅</td><td>✅</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;" data-i18n="pricing.feat.staff">Сотрудники</td>
+                    <td style="color:var(--red);opacity:0.5;">❌</td><td>✅</td><td>✅</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;" data-i18n="pricing.feat.ai">ИИ советник</td>
+                    <td style="color:var(--red);opacity:0.5;">❌</td><td>✅</td><td>✅</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;" data-i18n="pricing.feat.pdf">Экспорт PDF</td>
+                    <td style="color:var(--red);opacity:0.5;">❌</td><td>✅</td><td>✅</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;" data-i18n="pricing.feat.branches">Филиалы</td>
+                    <td>1</td><td>1</td><td data-i18n="pricing.branch_5">до 5</td>
+                </tr>
+                <tr>
+                    <td style="text-align: left;" data-i18n="pricing.feat.support">Поддержка</td>
+                    <td data-i18n="pricing.support.basic">Базовая</td><td data-i18n="pricing.support.std">Стандартная</td><td data-i18n="pricing.support.prio">Приоритетная</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- FAQ -->
+    <div class="faq-section">
+        <h2 style="text-align: center; margin-bottom: 30px;" data-i18n="pricing.faq_title">Частые вопросы</h2>
+        <div class="faq-item" onclick="this.classList.toggle('active')">
+            <h4><span data-i18n="pricing.faq1_q">Можно ли сменить тариф?</span> <span>+</span></h4>
+            <p data-i18n="pricing.faq1_a">Да, в любое время. Переход на более высокий тариф мгновенный.</p>
+        </div>
+        <div class="faq-item" onclick="this.classList.toggle('active')">
+            <h4><span data-i18n="pricing.faq2_q">Как происходит оплата?</span> <span>+</span></h4>
+            <p data-i18n="pricing.faq2_a">Оплата через Payme, Click или банковский перевод. Чек отправляется на email.</p>
+        </div>
+        <div class="faq-item" onclick="this.classList.toggle('active')">
+            <h4><span data-i18n="pricing.faq3_q">Есть ли пробный период?</span> <span>+</span></h4>
+            <p data-i18n="pricing.faq3_a">Да, 14 дней бесплатно для тарифов Про и Бизнес.</p>
+        </div>
+        <div class="faq-item" onclick="this.classList.toggle('active')">
+            <h4><span data-i18n="pricing.faq4_q">Данные сохранятся при смене тарифа?</span> <span>+</span></h4>
+            <p data-i18n="pricing.faq4_a">Да, все ваши данные сохраняются в браузере независимо от тарифа.</p>
+        </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="cta-block">
+        <h2 data-i18n="pricing.cta_t">Не уверены какой тариф выбрать?</h2>
+        <p style="margin-bottom: 20px;" data-i18n="pricing.cta_d">Начните с бесплатного 14-дневного пробного периода тарифа Про</p>
+        <a href="{{ url_for('application') }}" class="btn btn-primary btn-lg" data-i18n="pricing.cta_btn">🚀 Попробовать бесплатно 14 дней</a>
+        <p style="margin-top: 15px; font-size: 13px; color: var(--text-muted);" data-i18n="pricing.cta_note">Без привязки карты • Отмена в любое время</p>
+    </div>
+</section>
+
+{% endblock %}
+
+{% block extra_js %}
+<script>
+    let isYearly = false;
+    function toggleBilling() {
+        isYearly = !isYearly;
+        const knob = document.getElementById('toggleKnob');
+        if(isYearly) {
+            knob.style.transform = 'translateX(22px)';
+            document.querySelectorAll('.monthly-price').forEach(el => el.style.display = 'none');
+            document.querySelectorAll('.yearly-price').forEach(el => el.style.display = 'block');
+        } else {
+            knob.style.transform = 'translateX(0)';
+            document.querySelectorAll('.monthly-price').forEach(el => el.style.display = 'block');
+            document.querySelectorAll('.yearly-price').forEach(el => el.style.display = 'none');
+        }
+    }
+</script>
+{% endblock %}

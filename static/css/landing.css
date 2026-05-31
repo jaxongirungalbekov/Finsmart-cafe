@@ -1,0 +1,235 @@
+/* HERO Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 90vh;
+  padding: 0 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  background-image: 
+    linear-gradient(rgba(10, 15, 30, 0.8), rgba(10, 15, 30, 0.95)),
+    linear-gradient(rgba(37, 99, 235, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 99, 235, 0.05) 1px, transparent 1px);
+  background-size: 100% 100%, 30px 30px, 30px 30px;
+  border-bottom: 1px solid var(--border);
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 600px;
+  z-index: 2;
+}
+
+.hero .subtitle {
+  margin-bottom: 40px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 20px;
+}
+
+.hero-visual {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.abstract-chart {
+  width: 400px;
+  height: 300px;
+  position: relative;
+}
+
+.abstract-chart .bar {
+  position: absolute;
+  bottom: 20px;
+  width: 40px;
+  background: linear-gradient(to top, var(--blue-primary), var(--blue-light));
+  border-radius: 4px 4px 0 0;
+  animation: grow 2s ease-out infinite alternate;
+}
+
+.bar-1 { left: 50px; height: 100px; animation-delay: 0s; }
+.bar-2 { left: 150px; height: 180px; animation-delay: 0.5s; }
+.bar-3 { left: 250px; height: 140px; animation-delay: 1s; }
+
+@keyframes grow {
+  0% { transform: scaleY(0.8); transform-origin: bottom; }
+  100% { transform: scaleY(1.1); transform-origin: bottom; }
+}
+
+.pulse-point {
+  position: absolute;
+  top: 50px;
+  right: 50px;
+  width: 15px;
+  height: 15px;
+  background: var(--blue-light);
+  border-radius: 50%;
+  box-shadow: 0 0 20px var(--blue-light);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.7); }
+  70% { box-shadow: 0 0 0 20px rgba(56, 189, 248, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(56, 189, 248, 0); }
+}
+
+.line-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* STATS Section */
+.stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 60px 5%;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border);
+}
+
+.stat-card {
+  text-align: center;
+}
+
+.stat-card h3 {
+  font-size: 2.5rem;
+  color: var(--blue-light);
+  margin-bottom: 10px;
+}
+
+/* FEATURES Grid */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  padding: 80px 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 30px;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.feature-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--blue-primary);
+  transform: scaleX(0);
+  transition: var(--transition);
+  transform-origin: left;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  background: var(--bg-card-hover);
+}
+
+.feature-card:hover::after {
+  transform: scaleX(1);
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+/* HOW IT WORKS Section */
+.how-it-works {
+  padding: 80px 5%;
+  background: var(--bg-secondary);
+  text-align: center;
+}
+
+.steps-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.step {
+  flex: 1;
+  min-width: 200px;
+  padding: 20px;
+}
+
+.step-number {
+  font-size: 3rem;
+  color: var(--blue-primary);
+  margin-bottom: 15px;
+}
+
+.step-arrow {
+  font-size: 2rem;
+  color: var(--text-muted);
+}
+
+/* CTA Section */
+.cta {
+  padding: 100px 5%;
+  background: linear-gradient(135deg, var(--bg-secondary), var(--blue-primary));
+  text-align: center;
+}
+
+.cta-content {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.cta-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.cta-content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding-top: 100px;
+  }
+  .hero-actions {
+    justify-content: center;
+    flex-direction: column;
+  }
+  .hero-visual {
+    margin-top: 50px;
+  }
+  .stats {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .step-arrow {
+    display: none;
+  }
+}

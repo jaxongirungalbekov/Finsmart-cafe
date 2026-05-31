@@ -1,0 +1,704 @@
+{
+  "meta": {
+    "title_default": "FinSmart Cafe — smart finance tracking",
+    "title_home": "FinSmart Cafe — home",
+    "title_about": "FinSmart Cafe — about",
+    "title_features": "FinSmart Cafe — features",
+    "title_pricing": "FinSmart Cafe — pricing",
+    "title_app": "FinSmart Cafe — dashboard",
+    "title_404": "404 — page not found"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "features": "Features",
+    "pricing": "Pricing",
+    "open_app": "Open app",
+    "footer_app": "App"
+  },
+  "lang": {
+    "ru": "RU",
+    "en": "EN",
+    "uz": "UZ"
+  },
+  "footer": {
+    "tagline": "Accounting for Uzbekistan’s food service businesses",
+    "links": "Links",
+    "info": "Information",
+    "diploma": "Diploma project 2026",
+    "nsbu": "NSBU Uzbekistan",
+    "mvp": "MVP 1.0",
+    "copyright": "© 2026 FinSmart Cafe. Built for small cafés and restaurants in Uzbekistan"
+  },
+  "home": {
+    "hero": {
+      "title": "Smart financial tracking for your business",
+      "subtitle": "FinSmart Cafe — accounting for Uzbekistan’s food service businesses.",
+      "open": "Open app →",
+      "more": "Learn more →"
+    },
+    "stat": {
+      "modules": {
+        "t": "5 modules",
+        "d": "Full toolset"
+      },
+      "nsbu": {
+        "t": "NSBU",
+        "d": "National standards of Uzbekistan"
+      },
+      "ml": {
+        "t": "ML forecast",
+        "d": "Linear regression"
+      }
+    },
+    "fc1": {
+      "t": "Real-time dashboard",
+      "d": "Instant overview of key financial metrics."
+    },
+    "fc2": {
+      "t": "Profit forecast (ML)",
+      "d": "Predict future revenue from historical data."
+    },
+    "fc3": {
+      "t": "AI advisor",
+      "d": "Automated insights and answers to your questions."
+    },
+    "fc4": {
+      "t": "Financial reporting",
+      "d": "Reporting aligned with NSBU standards."
+    },
+    "fc5": {
+      "t": "Data storage",
+      "d": "Secure storage in your browser (localStorage)."
+    },
+    "fc6": {
+      "t": "Export reports",
+      "d": "Print and download data as JSON."
+    },
+    "how": {
+      "title": "How it works",
+      "s1": {
+        "t": "Enter your data",
+        "d": "Fill in income and expense inputs."
+      },
+      "s2": {
+        "t": "The system analyzes",
+        "d": "Automatic KPI and metric calculation."
+      },
+      "s3": {
+        "t": "Get results",
+        "d": "Review charts, forecasts, and reports."
+      }
+    },
+    "cta": {
+      "t": "Start analyzing now",
+      "d": "Free. No registration. All data stays in your browser.",
+      "btn": "Open FinSmart Cafe →"
+    }
+  },
+  "about": {
+    "title": "About FinSmart Cafe",
+    "subtitle": "FinSmart Cafe is an information system for accounting and analysis of enterprise financial indicators, developed as a diploma project on “Accounting information systems in the economy”.",
+    "goals_title": "System goals",
+    "g1": "Automate financial accounting",
+    "g2": "Visualize key metrics",
+    "g3": "Forecasting from historical data",
+    "g4": "Compliance with NSBU standards of Uzbekistan",
+    "tech_title": "Technology stack",
+    "tech": {
+      "flask_t": "Python Flask",
+      "flask_d": "Web framework",
+      "chart_t": "Chart.js",
+      "chart_d": "Data visualization",
+      "ls_t": "localStorage",
+      "ls_d": "Data storage",
+      "lr_t": "Linear regression",
+      "lr_d": "Forecasting (ML)"
+    },
+    "cmp": {
+      "title": "Comparison with alternatives",
+      "criterion": "Criterion",
+      "cost": "Cost",
+      "nsbu": "NSBU Uzbekistan",
+      "ml": "ML forecast",
+      "simplicity": "Ease of use",
+      "smb": "Small business",
+      "per_year": "year",
+      "free": "Free",
+      "partial": "Partial",
+      "simple": "Simple",
+      "hard": "Complex",
+      "medium": "Medium",
+      "very_hard": "Very complex"
+    },
+    "project": {
+      "title": "Project information",
+      "year": "Year:",
+      "year_v": "Diploma thesis, 2026",
+      "comp": "Compliance:",
+      "comp_v": "NSBU No. 1, No. 3",
+      "ver": "Version:",
+      "ver_v": "MVP 1.0"
+    }
+  },
+  "features": {
+    "page_title": "Platform capabilities",
+    "page_sub": "A detailed overview of all FinSmart Cafe modules",
+    "f1": {
+      "t": "1. Dashboard",
+      "p": "A real-time snapshot of your business’s financial health.",
+      "l1": "KPI cards (Revenue, Expenses, Profit, Margin)",
+      "l2": "Monthly profit trend (Chart.js)",
+      "l3": "Expense structure",
+      "l4": "Quarter comparison"
+    },
+    "f2": {
+      "t": "2. Data entry",
+      "p": "A convenient form tailored to small businesses in Uzbekistan.",
+      "l1": "13 detailed fields",
+      "l2": "Expense categorization",
+      "l3": "Adapted to NSBU",
+      "l4": "Auto recalculation on save"
+    },
+    "f3": {
+      "t": "3. Profit forecast",
+      "p": "Machine learning (linear regression) to predict future performance.",
+      "l1": "Configurable forecast period",
+      "l2": "Trend visualization",
+      "l3": "Growth factor included"
+    },
+    "f4": {
+      "t": "4. AI advisor",
+      "p": "An intelligent assistant that analyzes your data and provides tailored recommendations.",
+      "l1": "Automatic insights on open",
+      "l2": "Profitability analysis",
+      "l3": "Chat with answers to key questions"
+    },
+    "f5": {
+      "t": "5. NSBU reporting",
+      "p": "Structured tables aligned with national accounting standards.",
+      "l1": "Financial results tables",
+      "l2": "Percentage expense structure",
+      "l3": "Aligned with NSBU No. 1 and 3"
+    },
+    "f6": {
+      "t": "6. Export",
+      "p": "Save analysis results for later use.",
+      "l1": "Print reports (Print API)",
+      "l2": "Download database (JSON)",
+      "l3": "Storage management"
+    }
+  },
+  "e404": {
+    "text": "Page not found",
+    "back": "← Back to home"
+  },
+  "pricing": {
+    "title": "Simple, transparent pricing",
+    "sub": "Choose a plan that fits your venue",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "discount": "-20%",
+    "basic": "Basic",
+    "basic_sub": "For small cafés and food spots",
+    "pro": "Pro",
+    "pro_sub": "For growing cafés and restaurants",
+    "business": "Business",
+    "business_sub": "For chains and large venues",
+    "per_mo": "UZS/mo",
+    "start": "Get started",
+    "choose_pro": "Choose Pro",
+    "contact": "Contact us",
+    "popular": "Popular",
+    "for_chains": "For chains",
+    "compare_title": "Compare plans",
+    "feat_col": "Feature",
+    "feat": {
+      "kpi": "KPI dashboard",
+      "food": "Food Cost %",
+      "nsbu": "NSBU reports",
+      "forecast": "Profit forecast",
+      "menu": "Menu analytics",
+      "wh": "Warehouse management",
+      "staff": "Staff",
+      "ai": "AI advisor",
+      "pdf": "PDF export",
+      "branches": "Branches",
+      "support": "Support"
+    },
+    "support": {
+      "basic": "Basic",
+      "std": "Standard",
+      "prio": "Priority"
+    },
+    "months_3": "3 mo.",
+    "months_12": "12 mo.",
+    "branch_5": "up to 5",
+    "faq_title": "FAQ",
+    "faq1_q": "Can I change plans?",
+    "faq1_a": "Yes, anytime. Upgrades are instant.",
+    "faq2_q": "How does billing work?",
+    "faq2_a": "Pay via Payme, Click, or bank transfer. Receipt emailed.",
+    "faq3_q": "Is there a trial?",
+    "faq3_a": "Yes, 14 days free on Pro and Business.",
+    "faq4_q": "Will my data stay if I change plans?",
+    "faq4_a": "Yes, data stays in your browser regardless of plan.",
+    "cta_t": "Not sure which plan to pick?",
+    "cta_d": "Start with a free 14-day Pro trial",
+    "cta_btn": "Try free for 14 days",
+    "cta_note": "No card required • Cancel anytime",
+    "f": {
+      "basic_li1": "KPI dashboard",
+      "basic_li2": "Financial data entry",
+      "basic_li3": "Food cost analysis",
+      "basic_li4": "Basic reports (NSBU)",
+      "basic_li5": "Profit forecast (3 mo.)",
+      "basic_li6": "Data storage",
+      "basic_no1": "Menu analytics",
+      "basic_no2": "Warehouse",
+      "basic_no3": "Staff management",
+      "basic_no4": "AI advisor",
+      "basic_no5": "PDF export",
+      "pro_li1": "Everything in Basic",
+      "pro_li2": "Menu analytics (top dishes)",
+      "pro_li3": "Warehouse management",
+      "pro_li4": "Staff management",
+      "pro_li5": "AI advisor",
+      "pro_li6": "Profit forecast (12 mo.)",
+      "pro_li7": "PDF report export",
+      "pro_li8": "Download data (JSON)",
+      "pro_no1": "Multi-branch",
+      "pro_no2": "Priority support",
+      "biz_li1": "Everything in Pro",
+      "biz_li2": "Up to 5 branches",
+      "biz_li3": "Consolidated dashboard",
+      "biz_li4": "Multiple menus",
+      "biz_li5": "Advanced analytics",
+      "biz_li6": "Priority support",
+      "biz_li7": "Dedicated manager",
+      "biz_li8": "Custom reports",
+      "biz_li9": "API access"
+    }
+  },
+  "currency": {
+    "sum": "UZS",
+    "sum_spaced": " UZS"
+  },
+  "plan": {
+    "basic": "Basic",
+    "pro": "Pro",
+    "business": "Business"
+  },
+  "app": {
+    "back": "← Home /",
+    "plan": {
+      "change": "Change"
+    },
+    "nav": {
+      "dashboard": "Dashboard",
+      "data": "Data entry",
+      "warehouse": "Warehouse",
+      "forecast": "Profit forecast",
+      "ai": "AI advisor",
+      "menu": "Menu analytics",
+      "staff": "Staff",
+      "reports": "Reports",
+      "settings": "Settings"
+    },
+    "wh_alert": "items running low",
+    "wh_alert_msg": "reorder needed",
+    "wh_go": "Go to warehouse →",
+    "dash": {
+      "title": "Dashboard"
+    },
+    "kpi": {
+      "revenue": "Revenue",
+      "foodcost": "Food Cost %",
+      "profit": "Net profit",
+      "margin": "Margin",
+      "visitors_mo": "Visitors / month",
+      "rev_day": "Revenue / day",
+      "avg_check": "Avg. check"
+    },
+    "ops": {
+      "title": "Café operating metrics",
+      "be": "Break-even point",
+      "be_vis": "guests/day",
+      "dish_margin": "Dish margin",
+      "per_guest": "per guest",
+      "payback": "Daily payback",
+      "payback_sub": "café turns positive",
+      "after_hours": "After {{h}} h"
+    },
+    "health": {
+      "title": "Venue financial health",
+      "fc_l": "Food Cost %",
+      "fc_r": "up to {{n}}% norm",
+      "prof_l": "Profitability %",
+      "prof_r": "target >{{n}}%",
+      "salary_l": "Payroll share %",
+      "rent_l": "Rent share %",
+      "eff_l": "Operating efficiency %"
+    },
+    "tips": {
+      "title": "Tips for your café"
+    },
+    "chart": {
+      "profit": "Monthly profit trend",
+      "rev_exp": "Revenue vs expenses (quarters)",
+      "structure": "Expense structure"
+    },
+    "data": {
+      "title": "Data entry"
+    },
+    "form": {
+      "company": "Venue name",
+      "company_ph": "Navruz Café",
+      "inn": "Business TIN",
+      "btype": "Venue type",
+      "period": "Reporting period",
+      "workdays": "Working days / month",
+      "hours": "Hours open / day",
+      "seats": "Seat count",
+      "tables": "Table count",
+      "visitors": "Visitors per day",
+      "avgcheck": "Avg. check (UZS)",
+      "revenue": "Food sales revenue",
+      "other_income": "Other income (delivery, events)",
+      "tax_type": "Tax type",
+      "tax_amt": "Tax amount",
+      "pr": "Planned monthly revenue (UZS)",
+      "pv": "Planned visitors/day"
+    },
+    "sec": {
+      "schedule": "Operating hours",
+      "main": "Main indicators",
+      "expenses": "Expenses by category (UZS)",
+      "planned": "Planned metrics (comparison)"
+    },
+    "qa": {
+      "title": "Quick estimate",
+      "rev": "Revenue:",
+      "exp": "Expenses:",
+      "prof": "Profit:",
+      "prof_title": "Margin:"
+    },
+    "btn": {
+      "save": "Save and calculate",
+      "demo": "Reset to demo data"
+    },
+    "forecast": {
+      "title": "Profit forecast (ML)",
+      "period": "Forecast horizon (mo)",
+      "growth": "Expected growth (%)",
+      "calc": "Calculate"
+    },
+    "ai": {
+      "title": "AI advisor",
+      "placeholder": "Type your question...",
+      "send": "Send"
+    },
+    "reports": {
+      "title": "NSBU reporting",
+      "print": "Print report",
+      "t1": "Table 1: Income statement (café)",
+      "t2": "Table 2: Key café metrics",
+      "col": {
+        "metric": "Item",
+        "sum": "Amount (UZS)",
+        "pct": "%",
+        "value": "Value",
+        "norm": "Norm"
+      }
+    },
+    "set": {
+      "title": "Settings",
+      "plan_title": "Current plan",
+      "active": "Active",
+      "next_bill": "Next charge: June 1, 2026",
+      "change_plan": "Change plan",
+      "demo_title": "Demo: switch plan",
+      "demo_sub": "For demo of feature locking only",
+      "data_title": "Data management",
+      "data_p": "All data is stored locally in your browser.",
+      "download": "Download database (JSON)",
+      "clear": "Clear all data",
+      "about_t": "About",
+      "about_l1": "FinSmart Cafe MVP 1.0",
+      "about_l2": "Built for small cafés and restaurants in Uzbekistan."
+    },
+    "wh": {
+      "title": "Warehouse",
+      "sub": "Stock levels and reorder alerts",
+      "kpi": {
+        "total": "SKUs in stock",
+        "low": "Running low",
+        "buy": "Items to reorder"
+      },
+      "list": "Ingredients",
+      "purchases": "Purchase list",
+      "add": "Add item",
+      "th": {
+        "name": "Ingredient",
+        "qty": "Stock",
+        "unit": "Unit",
+        "min": "Min. stock",
+        "status": "Status",
+        "action": "Action"
+      },
+      "form": {
+        "name": "Name",
+        "min": "Min."
+      },
+      "save": "Save"
+    },
+    "menu": {
+      "title": "Menu analytics",
+      "sub": "Dish profitability & popularity",
+      "best": "Most profitable dish",
+      "worst": "Review needed",
+      "top": "Top dishes & margin",
+      "by_margin": "By margin",
+      "add_dish": "Add dish",
+      "th": {
+        "dish": "Dish",
+        "price": "Price",
+        "fc": "Food Cost",
+        "fcp": "Food Cost %",
+        "margin": "Margin"
+      },
+      "chart": "Dish margin (UZS)"
+    },
+    "staff": {
+      "title": "Staff management",
+      "kpi": {
+        "n": "Total staff",
+        "payroll": "Total payroll (mo)",
+        "avg": "Average salary"
+      },
+      "list": "Staff list",
+      "add": "Add",
+      "th": {
+        "name": "Name",
+        "role": "Role",
+        "sal": "Salary/mo",
+        "type": "Type"
+      },
+      "tax_title": "Payroll tax estimate",
+      "tax_sub": "Automatic payroll tax per Uzbekistan rates.",
+      "tax_total": "Total salaries:",
+      "inps": "INPS (1%):",
+      "social": "Social tax (12%):",
+      "ndfl": "PIT (12%):",
+      "tax_exp": "Total payroll cost:",
+      "sync": "Send payroll to Data entry"
+    },
+    "modal": {
+      "locked": "Feature unavailable",
+      "body": "\"{{name}}\" is available on <strong>Pro</strong> and higher.",
+      "your_plan": "Your plan: Basic — 99,000 UZS/mo",
+      "pro_price": "Pro — 229,000 UZS/mo",
+      "upgrade": "Upgrade to Pro",
+      "close": "Close"
+    },
+    "wh_alert_items": "items running low",
+    "wh_alert_need": "reorder needed"
+  },
+  "common": {
+    "delete": "Delete",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "confirm": {
+    "demo_reset": "Reset all financial data to demo?",
+    "clear_all": "Delete all data?",
+    "wh_del": "Delete item?",
+    "menu_del": "Delete dish?",
+    "staff_del": "Delete employee?"
+  },
+  "toast": {
+    "saved": "Saved. Metrics updated."
+  },
+  "chart": {
+    "net_profit": "Net profit",
+    "revenue": "Revenue",
+    "expenses": "Expenses",
+    "hist_profit": "Historical profit",
+    "forecast": "Forecast",
+    "month_plus": "Month +{{n}}"
+  },
+  "menu": {
+    "chart_margin": "Margin (UZS)",
+    "st": {
+      "excellent": "Excellent",
+      "good": "Good value",
+      "mid": "Average",
+      "expensive": "Expensive"
+    },
+    "loss_abbr": "{{n}} loss"
+  },
+  "months": {
+    "short": {
+      "1": "Jan",
+      "2": "Feb",
+      "3": "Mar",
+      "4": "Apr",
+      "5": "May",
+      "6": "Jun",
+      "7": "Jul",
+      "8": "Aug",
+      "9": "Sep",
+      "10": "Oct",
+      "11": "Nov",
+      "12": "Dec"
+    }
+  },
+  "doughnut": {
+    "salary": "Payroll",
+    "rent": "Rent",
+    "utils": "Utilities",
+    "materials": "Materials",
+    "transport": "Transport",
+    "ads": "Advertising",
+    "other": "Other"
+  },
+  "biz": {
+    "cafe": "Café",
+    "restaurant": "Restaurant",
+    "fastfood": "Fast food",
+    "canteen": "Canteen",
+    "bakery": "Bakery"
+  },
+  "tax": {
+    "usn": "Turnover tax 4%",
+    "np": "Profit tax 15%"
+  },
+  "year": {
+    "2024": "2024",
+    "2025": "2025",
+    "2026": "2026"
+  },
+  "role": {
+    "cook": "Cook",
+    "waiter": "Waiter",
+    "cashier": "Cashier",
+    "admin": "Admin",
+    "cleaner": "Cleaner",
+    "other": "Other"
+  },
+  "emp": {
+    "full": "Full-time",
+    "part": "Part-time"
+  },
+  "unit": {
+    "kg": "kg",
+    "l": "L",
+    "pcs": "pcs",
+    "pack": "pack"
+  },
+  "stock": {
+    "out": "Out",
+    "critical": "Critical",
+    "low": "Low",
+    "ok": "OK"
+  },
+  "feature": {
+    "locked": {
+      "menu": "Menu analytics",
+      "wh": "Warehouse",
+      "staff": "Staff",
+      "ai": "AI advisor"
+    }
+  },
+  "kpi": {
+    "badge": {
+      "fc_great": "Great food cost",
+      "fc_ok": "Healthy for a café",
+      "fc_high": "High food cost",
+      "fc_crit": "Critical!"
+    }
+  },
+  "qa": {
+    "norm": "OK",
+    "high": "High",
+    "prof_great": "Great",
+    "prof_mid": "Medium",
+    "prof_low": "Low"
+  },
+  "hint": {
+    "plan": "Plan attainment: {{p}}%",
+    "rev_calc": "= {{v}} guests × {{c}} × {{d}} days"
+  },
+  "reports": {
+    "row": {
+      "rev_food": "Food sales revenue",
+      "other_inc": "Other income",
+      "total_inc": "TOTAL INCOME",
+      "food_cost": "Food purchases (Food Cost)",
+      "salary": "Staff payroll",
+      "rent": "Premises rent",
+      "util": "Utilities",
+      "trans": "Transport & delivery",
+      "ads": "Advertising",
+      "maint": "Maintenance",
+      "other_exp": "Other expenses",
+      "total_exp": "TOTAL EXPENSES",
+      "tax": "Tax ({{t}})",
+      "net": "NET PROFIT"
+    },
+    "tax": {
+      "usn": "Turnover tax 4%",
+      "np": "Profit tax 15%"
+    },
+    "t2": {
+      "fc": "Food Cost %",
+      "margin": "Margin %",
+      "rev_day": "Revenue / day",
+      "vis_mo": "Visitors / month",
+      "avg": "Avg. check"
+    },
+    "norm": {
+      "fc": "25-35%",
+      "margin": "> 15%",
+      "dash": "—"
+    }
+  },
+  "alert": {
+    "salary_sync": "Amount {{s}} copied to payroll. Click \"Save and calculate\" on Data entry."
+  },
+  "ai": {
+    "welcome": "Hi! I’m your virtual finance assistant. Ask me anything (e.g. “How to cut costs?”, “What’s the forecast?”, “Can we invest?”).",
+    "ins": {
+      "fc_excellent": "✅ Food cost {{p}}% — excellent! Procurement is optimal.",
+      "fc_good": "✅ Food cost {{p}}% — healthy for an Uzbek café.",
+      "fc_warn": "⚠️ Food cost {{p}}% — a bit high. Review suppliers or the menu.",
+      "fc_bad": "🔴 Food cost {{p}}% — critical! Cut procurement or raise the average check.",
+      "check_low": "📊 Avg. check {{c}} UZS — low. Add mid-priced dishes.",
+      "check_mid": "✅ Avg. check {{c}} UZS — solid for a Tashkent café.",
+      "check_high": "💎 Avg. check {{c}} UZS — premium. Keep service quality high.",
+      "tax_usn": "💡 Tax tip: turnover tax 4% is cheaper. Saving: {{d}} UZS vs profit tax 15%.",
+      "tax_np": "💡 Tax tip: profit tax 15% is cheaper. Saving: {{d}} UZS vs turnover tax 4%."
+    },
+    "chat": {
+      "fc": "Your café’s food cost is {{p}}%. Tips: 1) Trim high-cost dishes. 2) Find wholesale suppliers. 3) Control portions.",
+      "traffic": "You have {{v}} visitors/day and ~{{r}} UZS/day revenue. To grow: 1) Run Instagram/Telegram ads. 2) Add loyalty. 3) Consider delivery partners.",
+      "tax": "At revenue {{rev}} UZS: turnover tax = {{usn}} UZS, profit tax = {{np}} UZS. Better: {{better}}. Saving: {{diff}} UZS.",
+      "default": "Venue \"{{name}}\": Revenue {{rev}} UZS, margin {{m}}%. Ask me about food cost, traffic, or taxes!"
+    }
+  },
+  "tips": {
+    "fc_high": "🛒 Food cost above norm. Review procurement for top 3 costly dishes",
+    "fc_ok": "✅ Food cost is healthy — keep monitoring procurement",
+    "rent_high": "🏠 Rent is {{p}}% of revenue. Try to grow customer traffic",
+    "rent_ok": "✅ Rent share is optimal",
+    "vis_low": "👥 Low traffic. Run a promo: business lunch or weekday discount",
+    "vis_mid": "📈 Good traffic. Add delivery or catering to grow",
+    "vis_high": "🎉 Great traffic! Ensure the kitchen keeps up"
+  },
+  "wh": {
+    "crit_abbr": "{{n}} crit."
+  },
+  "staff": {
+    "fot_abbr": "Payroll: {{s}}"
+  }
+}

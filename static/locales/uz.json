@@ -1,0 +1,704 @@
+{
+  "meta": {
+    "title_default": "FinSmart Cafe — aqlli moliya hisobi",
+    "title_home": "FinSmart Cafe — bosh sahifa",
+    "title_about": "FinSmart Cafe — tizim haqida",
+    "title_features": "FinSmart Cafe — imkoniyatlar",
+    "title_pricing": "FinSmart Cafe — tariflar",
+    "title_app": "FinSmart Cafe — dashboard",
+    "title_404": "404 — sahifa topilmadi"
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "about": "Tizim haqida",
+    "features": "Imkoniyatlar",
+    "pricing": "Tariflar",
+    "open_app": "Tizimni ochish",
+    "footer_app": "Ilova"
+  },
+  "lang": {
+    "ru": "RU",
+    "en": "EN",
+    "uz": "UZ"
+  },
+  "footer": {
+    "tagline": "O‘zbekiston jamoat ovqatlanishi korxonalari uchun hisob tizimi",
+    "links": "Havolalar",
+    "info": "Ma’lumot",
+    "diploma": "2026-yil diplom loyihasi",
+    "nsbu": "O‘zbekiston NTBU",
+    "mvp": "MVP 1.0",
+    "copyright": "© 2026 FinSmart Cafe. O‘zbekistonning kichik kafelari va restoranlari uchun ishlab chiqilgan"
+  },
+  "home": {
+    "hero": {
+      "title": "Korxonangizning aqlli moliya hisobi",
+      "subtitle": "FinSmart Cafe — O‘zbekistonda jamoat ovqatlanishi korxonalari uchun hisob tizimi.",
+      "open": "Tizimni ochish →",
+      "more": "Batafsil →"
+    },
+    "stat": {
+      "modules": {
+        "t": "5 modul",
+        "d": "To‘liq vositalar to‘plami"
+      },
+      "nsbu": {
+        "t": "NTBU",
+        "d": "O‘zbekiston milliy standartlari"
+      },
+      "ml": {
+        "t": "ML prognoz",
+        "d": "Chiziqli regressiya"
+      }
+    },
+    "fc1": {
+      "t": "Real vaqtda dashboard",
+      "d": "Asosiy moliya ko‘rsatkichlarining bir zumda ko‘rinishi."
+    },
+    "fc2": {
+      "t": "Foyda prognozi (ML)",
+      "d": "Tarixdan kelajak daromadini bashorat qilish."
+    },
+    "fc3": {
+      "t": "AI maslahatchi",
+      "d": "Avtomatik tushunchalar va savollarga javoblar."
+    },
+    "fc4": {
+      "t": "Moliya axborotnomalari",
+      "d": "NTBU standartlari bo‘yicha hisobotlar."
+    },
+    "fc5": {
+      "t": "Ma’lumotlarni saqlash",
+      "d": "Brauzerda xavfsiz saqlash (localStorage)."
+    },
+    "fc6": {
+      "t": "Hisobotlarni eksport",
+      "d": "JSON formatida chop etish va yuklab olish."
+    },
+    "how": {
+      "title": "Bu qanday ishlaydi",
+      "s1": {
+        "t": "Ma’lumotlarni kiriting",
+        "d": "Daromad va xarajatlar formasini to‘ldiring."
+      },
+      "s2": {
+        "t": "Tizim tahlil qiladi",
+        "d": "KPI va ko‘rsatkichlarni avtomatik hisoblash."
+      },
+      "s3": {
+        "t": "Natijani oling",
+        "d": "Grafiklar, prognozlar va hisobotlarni ko‘ring."
+      }
+    },
+    "cta": {
+      "t": "Hoziroq tahlilni boshlang",
+      "d": "Bepul. Ro‘yxatdan o‘tmasdan. Barcha ma’lumotlar brauzeringizda.",
+      "btn": "FinSmart Cafe ni ochish →"
+    }
+  },
+  "about": {
+    "title": "FinSmart Cafe tizimi",
+    "subtitle": "FinSmart Cafe — “Iqtisodiyotda buxgalteriya axborot tizimlari” mavzusidagi diplom loyihasi doirasida ishlab chiqilgan, korxona moliya ko‘rsatkichlari hisobi va tahlili axborot tizimi.",
+    "goals_title": "Tizim maqsadlari",
+    "g1": "Moliya hisobini avtomatlashtirish",
+    "g2": "Asosiy ko‘rsatkichlarni vizualizatsiya qilish",
+    "g3": "Tarixiy ma’lumotlar asosida prognozlash",
+    "g4": "O‘zbekiston Respublikasi NTBU standartlariga moslik",
+    "tech_title": "Texnologiyalar",
+    "tech": {
+      "flask_t": "Python Flask",
+      "flask_d": "Veb freymvork",
+      "chart_t": "Chart.js",
+      "chart_d": "Ma’lumotlarni vizualizatsiya",
+      "ls_t": "localStorage",
+      "ls_d": "Ma’lumotlarni saqlash",
+      "lr_t": "Chiziqli regressiya",
+      "lr_d": "Prognozlash (ML)"
+    },
+    "cmp": {
+      "title": "Muqobil dasturlar bilan solishtirish",
+      "criterion": "Mezon",
+      "cost": "Narxi",
+      "nsbu": "NTBU O‘zbekiston",
+      "ml": "ML prognoz",
+      "simplicity": "Foydalanish osonligi",
+      "smb": "Kichik biznes",
+      "per_year": "yil",
+      "free": "Bepul",
+      "partial": "Qisman",
+      "simple": "Oddiy",
+      "hard": "Murakkab",
+      "medium": "O‘rtacha",
+      "very_hard": "Juda murakkab"
+    },
+    "project": {
+      "title": "Loyiha haqida",
+      "year": "Yil:",
+      "year_v": "Diplom ishi, 2026",
+      "comp": "Moslik:",
+      "comp_v": "NTBU №1, №3",
+      "ver": "Versiya:",
+      "ver_v": "MVP 1.0"
+    }
+  },
+  "features": {
+    "page_title": "Platforma imkoniyatlari",
+    "page_sub": "FinSmart Cafe tizimining barcha modullari bo‘yicha batafsil sharh",
+    "f1": {
+      "t": "1. Dashboard",
+      "p": "Korxonangiz moliya salomatligi haqida real vaqtdayz snapshot.",
+      "l1": "KPI kartochkalar (Tushum, Xarajatlar, Foyda, Rentabellik)",
+      "l2": "Oylar bo‘yicha foyda dinamikasi (Chart.js)",
+      "l3": "Xarajatlar tuzilmasi",
+      "l4": "Kvartallarni solishtirish"
+    },
+    "f2": {
+      "t": "2. Ma’lumot kiritish",
+      "p": "O‘zbekiston kichik biznesi uchun qulay shakl.",
+      "l1": "13 ta batafsil maydon",
+      "l2": "Xarajatlarni toifalash",
+      "l3": "NTBU ga moslashtirilgan",
+      "l4": "Saqlashda avtomatik qayta hisoblash"
+    },
+    "f3": {
+      "t": "3. Foyda prognozi",
+      "p": "Kelajak ko‘rsatkichlarini bashorat qilish uchun ML (chiziqli regressiya).",
+      "l1": "Prognoz davrini sozlash",
+      "l2": "Trendni vizualizatsiya",
+      "l3": "O‘sish koeffitsienti hisobga olinadi"
+    },
+    "f4": {
+      "t": "4. AI maslahatchi",
+      "p": "Ma’lumotlaringizni tahlil qilib, shaxsiy tavsiyalar beradi.",
+      "l1": "Ochilganda avtomatik tushunchalar",
+      "l2": "Rentabellik tahlili",
+      "l3": "Asosiy savollarga javoblar chat"
+    },
+    "f5": {
+      "t": "5. NTBU hisobotlari",
+      "p": "Milliy buxgalteriya hisobi standartlariga mos jadvalar.",
+      "l1": "Moliya natijalari jadvallari",
+      "l2": "Xarajatlar foiz tuzilmasi",
+      "l3": "NTBU №1, №3 ga mos"
+    },
+    "f6": {
+      "t": "6. Eksport",
+      "p": "Tahlil natijalarini keyinroq uchun saqlash.",
+      "l1": "Hisobotlarni chop etish (Print API)",
+      "l2": "Ma’lumotlar bazasini yuklab olish (JSON)",
+      "l3": "Saqlashni boshqarish"
+    }
+  },
+  "e404": {
+    "text": "Sahifa topilmadi",
+    "back": "← Bosh sahifaga"
+  },
+  "pricing": {
+    "title": "Oddiy va shaffof tariflar",
+    "sub": "Muassasangizga mos rejasini tanlang",
+    "monthly": "Oylik",
+    "yearly": "Yillik",
+    "discount": "-20%",
+    "basic": "Asosiy",
+    "basic_sub": "Kichik kafeler va ovqatlanish nuqtalari uchun",
+    "pro": "Pro",
+    "pro_sub": "O‘sib borayotgan kafe va restoranlar uchun",
+    "business": "Biznes",
+    "business_sub": "Tarmoqlar va yirik muassasalar uchun",
+    "per_mo": "so‘m/oy",
+    "start": "Boshlash",
+    "choose_pro": "Pro ni tanlash",
+    "contact": "Biz bilan bog‘lanish",
+    "popular": "Mashhur",
+    "for_chains": "Tarmoqlar uchun",
+    "compare_title": "Tariflarni solishtirish",
+    "feat_col": "Funksiya",
+    "feat": {
+      "kpi": "KPI dashboard",
+      "food": "Food Cost %",
+      "nsbu": "NTBU hisobotlari",
+      "forecast": "Foyda prognozi",
+      "menu": "Menyu analitikasi",
+      "wh": "Ombor boshqaruvi",
+      "staff": "Xodimlar",
+      "ai": "AI maslahatchi",
+      "pdf": "PDF eksport",
+      "branches": "Filiallar",
+      "support": "Qo‘llab-quvvatlash"
+    },
+    "support": {
+      "basic": "Asosiy",
+      "std": "Standart",
+      "prio": "Ustuvor"
+    },
+    "months_3": "3 oy",
+    "months_12": "12 oy",
+    "branch_5": "5 gacha",
+    "faq_title": "Tez-tez beriladigan savollar",
+    "faq1_q": "Tarifni almashtirish mumkinmi?",
+    "faq1_a": "Ha, istalgan vaqt. Yuqori tarifga o‘tish zudlik bilan.",
+    "faq2_q": "To‘lov qanday amalga oshiriladi?",
+    "faq2_a": "Payme, Click yoki bank orqali. Chek emailga yuboriladi.",
+    "faq3_q": "Sinov muddati bormi?",
+    "faq3_a": "Ha, Pro va Biznes uchun 14 kun bepul.",
+    "faq4_q": "Tarif almashtirilsa ma’lumotlar saqlanadimi?",
+    "faq4_a": "Ha, ma’lumotlar tarifdan qat’i nazar brauzerda saqlanadi.",
+    "cta_t": "Qaysi tarifni tanlash noaniqmi?",
+    "cta_d": "Pro ning 14 kunlik bepul sinovi bilan boshlang",
+    "cta_btn": "14 kun bepul sinab ko‘ring",
+    "cta_note": "Karta talab qilinmaydi • Istalgan vaqt bekor qilish",
+    "f": {
+      "basic_li1": "KPI dashboard",
+      "basic_li2": "Moliya ma’lumotlarini kiritish",
+      "basic_li3": "Food cost tahlili",
+      "basic_li4": "Asosiy hisobotlar (NTBU)",
+      "basic_li5": "Foyda prognozi (3 oy)",
+      "basic_li6": "Ma’lumotlarni saqlash",
+      "basic_no1": "Menyu analitikasi",
+      "basic_no2": "Ombor",
+      "basic_no3": "Xodimlar boshqaruvi",
+      "basic_no4": "AI maslahatchi",
+      "basic_no5": "PDF eksport",
+      "pro_li1": "Asosiy dagi hammasi",
+      "pro_li2": "Menyu analitikasi (TOP taomlar)",
+      "pro_li3": "Ombor boshqaruvi",
+      "pro_li4": "Xodimlar boshqaruvi",
+      "pro_li5": "AI maslahatchi",
+      "pro_li6": "Foyda prognozi (12 oy)",
+      "pro_li7": "PDF hisobot eksporti",
+      "pro_li8": "Ma’lumotlarni yuklab olish (JSON)",
+      "pro_no1": "Ko‘p filiallilik",
+      "pro_no2": "Ustuvor qo‘llab-quvvatlash",
+      "biz_li1": "Pro dagi hammasi",
+      "biz_li2": "5 filialgacha",
+      "biz_li3": "Barcha nuqtalar bo‘yicha yig‘ma dashboard",
+      "biz_li4": "Bir nechta menyu boshqaruvi",
+      "biz_li5": "Kengaytirilgan analitika",
+      "biz_li6": "Ustuvor qo‘llab-quvvatlash",
+      "biz_li7": "Shaxsiy menejer",
+      "biz_li8": "Individual hisobotlar",
+      "biz_li9": "API kirish"
+    }
+  },
+  "currency": {
+    "sum": "so‘m",
+    "sum_spaced": " so‘m"
+  },
+  "plan": {
+    "basic": "Asosiy",
+    "pro": "Pro",
+    "business": "Biznes"
+  },
+  "app": {
+    "back": "← Bosh sahifa /",
+    "plan": {
+      "change": "Almashtirish"
+    },
+    "nav": {
+      "dashboard": "Dashboard",
+      "data": "Ma’lumot kiritish",
+      "warehouse": "Ombor",
+      "forecast": "Foyda prognozi",
+      "ai": "AI maslahatchi",
+      "menu": "Menyu analitikasi",
+      "staff": "Xodimlar",
+      "reports": "Hisobotlar",
+      "settings": "Sozlamalar"
+    },
+    "wh_alert": "pozitsiya tugab qoldi",
+    "wh_alert_msg": "qayta buyurtma kerak",
+    "wh_go": "Omborga o‘tish →",
+    "dash": {
+      "title": "Dashboard"
+    },
+    "kpi": {
+      "revenue": "Tushum",
+      "foodcost": "Food Cost %",
+      "profit": "Sof foyda",
+      "margin": "Rentabellik",
+      "visitors_mo": "Oyiga mehmonlar",
+      "rev_day": "Kunlik tushum",
+      "avg_check": "O‘rtacha chek"
+    },
+    "ops": {
+      "title": "Kafe operatsion ko‘rsatkichlari",
+      "be": "Zararsizlik nuqtasi",
+      "be_vis": "mehmon/kun",
+      "dish_margin": "Taom marjasi",
+      "per_guest": "mehmon uchun",
+      "payback": "Kunlik o‘zini oqlash",
+      "payback_sub": "kafe foydaga chiqadi",
+      "after_hours": "{{h}} soatdan keyin"
+    },
+    "health": {
+      "title": "Muassasa moliya salomatligi",
+      "fc_l": "Food Cost %",
+      "fc_r": "{{n}}% gacha norma",
+      "prof_l": "Rentabellik %",
+      "prof_r": "maqsad >{{n}}%",
+      "salary_l": "Ish haqi ulushi %",
+      "rent_l": "Ijara ulushi %",
+      "eff_l": "Operatsion samaradorlik %"
+    },
+    "tips": {
+      "title": "Kafengiz uchun maslahatlar"
+    },
+    "chart": {
+      "profit": "Oylar bo‘yicha foyda",
+      "rev_exp": "Tushum va xarajatlar (kvartallar)",
+      "structure": "Xarajatlar tuzilmasi"
+    },
+    "data": {
+      "title": "Ma’lumot kiritish"
+    },
+    "form": {
+      "company": "Muassasa nomi",
+      "company_ph": "Navro‘z Kafesi",
+      "inn": "Korxona STIR",
+      "btype": "Muassa turi",
+      "period": "Hisobot davri",
+      "workdays": "Oyiga ish kunlari",
+      "hours": "Kuniga soatlar",
+      "seats": "O‘rinlar soni",
+      "tables": "Stollar soni",
+      "visitors": "Kuniga mehmonlar",
+      "avgcheck": "O‘rtacha chek (so‘m)",
+      "revenue": "Taomlardan tushum",
+      "other_income": "Boshqa daromadlar (yetkazib berish, banketlar)",
+      "tax_type": "Soliq turi",
+      "tax_amt": "Soliq summasi",
+      "pr": "Oylik reja tushumi (so‘m)",
+      "pv": "Kunlik reja mehmonlar"
+    },
+    "sec": {
+      "schedule": "Ish vaqti",
+      "main": "Asosiy ko‘rsatkichlar",
+      "expenses": "Toifa bo‘yicha xarajatlar (so‘m)",
+      "planned": "Reja ko‘rsatkichlari (solishtirish)"
+    },
+    "qa": {
+      "title": "Dastlabki hisob",
+      "rev": "Tushum:",
+      "exp": "Xarajatlar:",
+      "prof": "Foyda:",
+      "prof_title": "Rentabellik:"
+    },
+    "btn": {
+      "save": "Saqlash va hisoblash",
+      "demo": "Demo ma’lumotlarga qaytarish"
+    },
+    "forecast": {
+      "title": "Foyda prognozi (ML)",
+      "period": "Prognoz davri (oy)",
+      "growth": "Kutilayotgan o‘sish (%)",
+      "calc": "Hisoblash"
+    },
+    "ai": {
+      "title": "AI maslahatchi",
+      "placeholder": "Savolingizni kiriting...",
+      "send": "Yuborish"
+    },
+    "reports": {
+      "title": "NTBU hisobotlari",
+      "print": "Hisobotni chop etish",
+      "t1": "Jadval 1: Moliya natijalari (kafe)",
+      "t2": "Jadval 2: Asosiy kafe ko‘rsatkichlari",
+      "col": {
+        "metric": "Ko‘rsatkich",
+        "sum": "Summa (so‘m)",
+        "pct": "%",
+        "value": "Qiymat",
+        "norm": "Norma"
+      }
+    },
+    "set": {
+      "title": "Sozlamalar",
+      "plan_title": "Joriy tarif",
+      "active": "Faol",
+      "next_bill": "Keyingi yechib olish: 2026-yil 1-iyun",
+      "change_plan": "Tarifni almashtirish",
+      "demo_title": "Demo: tarifni almashtirish",
+      "demo_sub": "Faqat funksiyalarni bloklash demos uchun",
+      "data_title": "Ma’lumotlarni boshqarish",
+      "data_p": "Barcha ma’lumotlar brauzeringizda mahalliy saqlanadi.",
+      "download": "Ma’lumotlar bazasini yuklab olish (JSON)",
+      "clear": "Barcha ma’lumotlarni tozalash",
+      "about_t": "Tizim haqida",
+      "about_l1": "FinSmart Cafe MVP 1.0",
+      "about_l2": "O‘zbekistonning kichik kafe va restoranlari uchun."
+    },
+    "wh": {
+      "title": "Ombor boshqaruvi",
+      "sub": "Ingredient qoldiqlari va qayta buyurtma ogohlantirishlari",
+      "kpi": {
+        "total": "Ombordagi pozitsiyalar",
+        "low": "Tugab qolmoqda",
+        "buy": "Qayta buyurtma kerak"
+      },
+      "list": "Ingredientlar ro‘yxati",
+      "purchases": "Xaridlar ro‘yxati",
+      "add": "Pozitsiya qo‘shish",
+      "th": {
+        "name": "Ingredient",
+        "qty": "Qoldiq",
+        "unit": "O‘lch.",
+        "min": "Min. qoldiq",
+        "status": "Holat",
+        "action": "Harakat"
+      },
+      "form": {
+        "name": "Nom",
+        "min": "Min."
+      },
+      "save": "Saqlash"
+    },
+    "menu": {
+      "title": "Menyu analitikasi",
+      "sub": "Taomlarning rentabelligi va mashhurligi",
+      "best": "Eng rentabel taom",
+      "worst": "Qayta ko‘rib chiqing",
+      "top": "TOP taomlar va rentabellik",
+      "by_margin": "Marja bo‘yicha",
+      "add_dish": "Taom qo‘shish",
+      "th": {
+        "dish": "Taom",
+        "price": "Narx",
+        "fc": "Food Cost",
+        "fcp": "Food Cost %",
+        "margin": "Marja"
+      },
+      "chart": "Taomlar bo‘yicha marja (so‘m)"
+    },
+    "staff": {
+      "title": "Xodimlar boshqaruvi",
+      "kpi": {
+        "n": "Jami xodimlar",
+        "payroll": "Umumiy ish haqi (oy)",
+        "avg": "O‘rtacha ish haqi"
+      },
+      "list": "Xodimlar ro‘yxati",
+      "add": "Qo‘shish",
+      "th": {
+        "name": "Ism",
+        "role": "Lavozim",
+        "sal": "Ish haqi/oy",
+        "type": "Turi"
+      },
+      "tax_title": "Ish haqi soliqlari hisobi",
+      "tax_sub": "O‘zbekiston stavkalari bo‘yicha avtomatik hisob.",
+      "tax_total": "Jami ish haqi:",
+      "inps": "IBPS (1%):",
+      "social": "Ijtimoiy soliq (12%):",
+      "ndfl": "Daromad solig‘i (12%):",
+      "tax_exp": "Ish haqi xarajatlari jami:",
+      "sync": "Ish haqini ma’lumot kiritishga o‘tkazish"
+    },
+    "modal": {
+      "locked": "Funksiya mavjud emas",
+      "body": "&laquo;{{name}}&raquo; <strong>Pro</strong> va undan yuqori tarifda mavjud.",
+      "your_plan": "Sizning tarifingiz: Asosiy — 99 000 so‘m/oy",
+      "pro_price": "Pro — 229 000 so‘m/oy",
+      "upgrade": "Pro ga o‘tish",
+      "close": "Yopish"
+    },
+    "wh_alert_items": "pozitsiya tugab qolmoqda",
+    "wh_alert_need": "qayta buyurtma kerak"
+  },
+  "common": {
+    "delete": "O‘chirish",
+    "yes": "Ha",
+    "no": "Yo‘q"
+  },
+  "confirm": {
+    "demo_reset": "Barcha moliya ma’lumotlarini demo holatiga qaytasizmi?",
+    "clear_all": "Barcha ma’lumotlarni o‘chirasizmi?",
+    "wh_del": "Pozitsiyani o‘chirasizmi?",
+    "menu_del": "Taomni o‘chirasizmi?",
+    "staff_del": "Xodimni o‘chirasizmi?"
+  },
+  "toast": {
+    "saved": "Saqlangan. Ko‘rsatkichlar yangilandi."
+  },
+  "chart": {
+    "net_profit": "Sof foyda",
+    "revenue": "Tushum",
+    "expenses": "Xarajatlar",
+    "hist_profit": "Tarixiy foyda",
+    "forecast": "Prognoz",
+    "month_plus": "Oy +{{n}}"
+  },
+  "menu": {
+    "chart_margin": "Marja (so‘m)",
+    "st": {
+      "excellent": "A’lo",
+      "good": "Foydali",
+      "mid": "O‘rtacha",
+      "expensive": "Qimmat"
+    },
+    "loss_abbr": "{{n}} zarar"
+  },
+  "months": {
+    "short": {
+      "1": "Yan",
+      "2": "Fev",
+      "3": "Mar",
+      "4": "Apr",
+      "5": "May",
+      "6": "Iyun",
+      "7": "Iyul",
+      "8": "Avg",
+      "9": "Sen",
+      "10": "Okt",
+      "11": "Noy",
+      "12": "Dek"
+    }
+  },
+  "doughnut": {
+    "salary": "Ish haqi",
+    "rent": "Ijara",
+    "utils": "Kommunal",
+    "materials": "Materiallar",
+    "transport": "Transport",
+    "ads": "Reklama",
+    "other": "Boshqa"
+  },
+  "biz": {
+    "cafe": "Kafe",
+    "restaurant": "Restoran",
+    "fastfood": "Fastfud",
+    "canteen": "Oshxona",
+    "bakery": "Konditer"
+  },
+  "tax": {
+    "usn": "Aylanma bo‘yicha 4%",
+    "np": "Foyda solig‘i — 15%"
+  },
+  "year": {
+    "2024": "2024-yil",
+    "2025": "2025-yil",
+    "2026": "2026-yil"
+  },
+  "role": {
+    "cook": "Oshpaz",
+    "waiter": "Ofitsiant",
+    "cashier": "Kassir",
+    "admin": "Administrator",
+    "cleaner": "Farrosh",
+    "other": "Boshqa"
+  },
+  "emp": {
+    "full": "Shtat",
+    "part": "Qisman"
+  },
+  "unit": {
+    "kg": "kg",
+    "l": "l",
+    "pcs": "dona",
+    "pack": "qadoq"
+  },
+  "stock": {
+    "out": "Yo‘q",
+    "critical": "Kritik",
+    "low": "Kam",
+    "ok": "OK"
+  },
+  "feature": {
+    "locked": {
+      "menu": "Menyu analitikasi",
+      "wh": "Ombor",
+      "staff": "Xodimlar",
+      "ai": "AI maslahatchi"
+    }
+  },
+  "kpi": {
+    "badge": {
+      "fc_great": "Food cost a’lo",
+      "fc_ok": "Kafe uchun norma",
+      "fc_high": "Food cost yuqori",
+      "fc_crit": "Kritik!"
+    }
+  },
+  "qa": {
+    "norm": "Norma",
+    "high": "Yuqori",
+    "prof_great": "A’lo",
+    "prof_mid": "O‘rtacha",
+    "prof_low": "Past"
+  },
+  "hint": {
+    "plan": "Reja bajarilishi: {{p}}%",
+    "rev_calc": "= {{v}} mehmon × {{c}} × {{d}} kun"
+  },
+  "reports": {
+    "row": {
+      "rev_food": "Taomlardan tushum",
+      "other_inc": "Boshqa daromadlar",
+      "total_inc": "JAMI DAROMADLAR",
+      "food_cost": "Mahsulot xaridi (Food Cost)",
+      "salary": "Xodimlar ish haqi",
+      "rent": "Bino ijarasi",
+      "util": "Kommunal xizmatlar",
+      "trans": "Transport va yetkazib berish",
+      "ads": "Reklama",
+      "maint": "Texnik xizmat",
+      "other_exp": "Boshqa xarajatlar",
+      "total_exp": "JAMI XARAJATLAR",
+      "tax": "Soliq ({{t}})",
+      "net": "SOF FOYDA"
+    },
+    "tax": {
+      "usn": "Aylanma 4%",
+      "np": "FS 15%"
+    },
+    "t2": {
+      "fc": "Food Cost %",
+      "margin": "Rentabellik %",
+      "rev_day": "Kunlik tushum",
+      "vis_mo": "Oyiga mehmonlar",
+      "avg": "O‘rtacha chek"
+    },
+    "norm": {
+      "fc": "25-35%",
+      "margin": "> 15%",
+      "dash": "—"
+    }
+  },
+  "alert": {
+    "salary_sync": "{{s}} summasi \"Xodim ish haqi\" maydoniga ko‘chirildi! \"Ma’lumot kiritish\"da \"Saqlash va hisoblash\"ni bosing."
+  },
+  "ai": {
+    "welcome": "Salom! Men sizning virtual moliya yordamchingizman. Savol bering (masalan: “Xarajatlarni qanday kamaytirish?”, “Prognoz qanday?”, “Investitsiya qilish mumkinmi?”).",
+    "ins": {
+      "fc_excellent": "✅ Food cost {{p}}% — a’lo! Mahsulot xaridi optimal.",
+      "fc_good": "✅ Food cost {{p}}% — O‘zbekiston kafesi uchun normada.",
+      "fc_warn": "⚠️ Food cost {{p}}% — biroz yuqori. Yetkazib beruvchilarni yoki menyuni qayta ko‘ring.",
+      "fc_bad": "🔴 Food cost {{p}}% — kritik! Xaridni qisqartiring yoki o‘rtacha chekni oshiring.",
+      "check_low": "📊 O‘rtacha chek {{c}} so‘m — past. O‘rtacha narxlidagi taomlar qo‘shing.",
+      "check_mid": "✅ O‘rtacha chek {{c}} so‘m — Toshkent uchun yaxshi.",
+      "check_high": "💎 O‘rtacha chek {{c}} so‘m — premium. Xizmat sifatini nazorat qiling.",
+      "tax_usn": "💡 Soliq maslahati: aylanma 4% manfaatliroq. Tejash: {{d}} so‘m (FS 15% ga nisbatan).",
+      "tax_np": "💡 Soliq maslahati: foyda solig‘i 15% manfaatliroq. Tejash: {{d}} so‘m (aylanma 4% ga nisbatan)."
+    },
+    "chat": {
+      "fc": "Kafengizning food cost {{p}}%. Tavsiyalar: 1) Menyuni qayta ko‘ring — yuqori tannarxli taomlarni olib tashlang. 2) Ulgurji yetkazib beruvchilarni toping. 3) Porsiyalarni nazorat qiling.",
+      "traffic": "Hozir {{v}} mehmon/kun, kunlik tushum {{r}} so‘m. O‘sish uchun: 1) Instagram/Telegram reklama. 2) Loyallik dasturi. 3) Yetkazib berish xizmatlari.",
+      "tax": "{{rev}} so‘m tushumda: aylanma = {{usn}} so‘m, FS = {{np}} so‘m. Afzal: {{better}}. Tejash: {{diff}} so‘m.",
+      "default": "\"{{name}}\": tushum {{rev}} so‘m, rentabellik {{m}}%. Food cost, mehmonlar yoki soliq haqida so‘rang!"
+    }
+  },
+  "tips": {
+    "fc_high": "🛒 Food cost normadan yuqori. Eng qimmat 3 taom bo‘yicha xaridni qayta ko‘ring",
+    "fc_ok": "✅ Food cost normada — xaridni nazorat qilishda davom eting",
+    "rent_high": "🏠 Ijara tushumning {{p}}% ini egallaydi. Mijozlar oqimini oshirishga harakat qiling",
+    "rent_ok": "✅ Ijara ulushi optimal",
+    "vis_low": "👥 Kam mehmon. Aksiya qiling: biznes-lanch yoki kunlik chegirma",
+    "vis_mid": "📈 Yaxshi oqim. O‘sish uchun yetkazib berish yoki banketlar qo‘shing",
+    "vis_high": "🎉 Ajoyib trafik! Oshxona yuklamaga bardosh berayotganiga ishonch hosil qiling"
+  },
+  "wh": {
+    "crit_abbr": "{{n}} krit."
+  },
+  "staff": {
+    "fot_abbr": "Ish haqi: {{s}}"
+  }
+}

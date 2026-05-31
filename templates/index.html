@@ -1,0 +1,117 @@
+{% extends "base.html" %}
+
+{% block body_attrs %}data-i18n-title="meta.title_home"{% endblock %}
+
+{% block title %}FinSmart Cafe - Главная{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/landing.css') }}">
+{% endblock %}
+
+{% block content %}
+<!-- HERO Section -->
+<section class="hero">
+    <div class="hero-content">
+        <h1 class="display-title" data-i18n="home.hero.title">Умный учёт финансов вашего предприятия</h1>
+        <p class="subtitle" data-i18n="home.hero.subtitle">FinSmart Cafe — система учёта для предприятий общественного питания Узбекистана.</p>
+        <div class="hero-actions">
+            <a href="{{ url_for('application') }}" class="btn btn-primary btn-lg" data-i18n="home.hero.open">🚀 Открыть систему →</a>
+            <a href="{{ url_for('features') }}" class="btn btn-secondary btn-lg" data-i18n="home.hero.more">📖 Узнать больше →</a>
+        </div>
+    </div>
+    <div class="hero-visual">
+        <div class="abstract-chart">
+            <div class="bar bar-1"></div>
+            <div class="bar bar-2"></div>
+            <div class="bar bar-3"></div>
+            <div class="pulse-point"></div>
+            <svg viewBox="0 0 100 100" class="line-svg">
+                <path d="M0 80 Q 25 20, 50 50 T 100 10" stroke="var(--blue-light)" fill="none" stroke-width="2"/>
+            </svg>
+        </div>
+    </div>
+</section>
+
+<!-- STATS Section -->
+<section class="stats">
+    <div class="stat-card">
+        <h3 data-i18n="home.stat.modules.t">5 модулей</h3>
+        <p data-i18n="home.stat.modules.d">Полный набор инструментов</p>
+    </div>
+    <div class="stat-card">
+        <h3 data-i18n="home.stat.nsbu.t">НСБУ</h3>
+        <p data-i18n="home.stat.nsbu.d">Национальные стандарты Узбекистана</p>
+    </div>
+    <div class="stat-card">
+        <h3 data-i18n="home.stat.ml.t">ML прогноз</h3>
+        <p data-i18n="home.stat.ml.d">Линейная регрессия</p>
+    </div>
+</section>
+
+<!-- FEATURES Section -->
+<section class="features-grid">
+    <div class="feature-card">
+        <div class="feature-icon">📊</div>
+        <h3 data-i18n="home.fc1.t">Дашборд в реальном времени</h3>
+        <p data-i18n="home.fc1.d">Мгновенный обзор ключевых финансовых показателей.</p>
+    </div>
+    <div class="feature-card">
+        <div class="feature-icon">📈</div>
+        <h3 data-i18n="home.fc2.t">Прогноз прибыли (ML)</h3>
+        <p data-i18n="home.fc2.d">Предсказание будущих доходов на основе истории.</p>
+    </div>
+    <div class="feature-card">
+        <div class="feature-icon">🤖</div>
+        <h3 data-i18n="home.fc3.t">ИИ советник</h3>
+        <p data-i18n="home.fc3.d">Автоматические инсайты и ответы на вопросы.</p>
+    </div>
+    <div class="feature-card">
+        <div class="feature-icon">📋</div>
+        <h3 data-i18n="home.fc4.t">Финансовая отчётность</h3>
+        <p data-i18n="home.fc4.d">Формирование отчётов по стандартам НСБУ.</p>
+    </div>
+    <div class="feature-card">
+        <div class="feature-icon">💾</div>
+        <h3 data-i18n="home.fc5.t">Сохранение данных</h3>
+        <p data-i18n="home.fc5.d">Безопасное хранение в браузере (localStorage).</p>
+    </div>
+    <div class="feature-card">
+        <div class="feature-icon">🖨️</div>
+        <h3 data-i18n="home.fc6.t">Экспорт отчётов</h3>
+        <p data-i18n="home.fc6.d">Печать и скачивание данных в формате JSON.</p>
+    </div>
+</section>
+
+<!-- HOW IT WORKS Section -->
+<section class="how-it-works">
+    <h2 class="section-title" data-i18n="home.how.title">Как это работает</h2>
+    <div class="steps-container">
+        <div class="step">
+            <div class="step-number">➊</div>
+            <h3 data-i18n="home.how.s1.t">Введите данные</h3>
+            <p data-i18n="home.how.s1.d">Заполните форму ввода доходов и расходов.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+            <div class="step-number">➋</div>
+            <h3 data-i18n="home.how.s2.t">Система анализирует</h3>
+            <p data-i18n="home.how.s2.d">Автоматический расчёт KPI и показателей.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+            <div class="step-number">➌</div>
+            <h3 data-i18n="home.how.s3.t">Получите результат</h3>
+            <p data-i18n="home.how.s3.d">Изучайте графики, прогнозы и отчёты.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta">
+    <div class="cta-content">
+        <h2 data-i18n="home.cta.t">Начните анализ прямо сейчас</h2>
+        <p data-i18n="home.cta.d">Бесплатно. Без регистрации. Все данные хранятся в вашем браузере.</p>
+        <a href="{{ url_for('application') }}" class="btn btn-primary btn-lg" data-i18n="home.cta.btn">🚀 Открыть FinSmart Cafe →</a>
+    </div>
+</section>
+{% endblock %}
